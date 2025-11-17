@@ -33,7 +33,7 @@ class ConsoleFormatter:
         """Print formatted analysis results"""
         print()
         print(self.color("=" * 80, 'BOLD'))
-        print(self.color(f"Java Mock Generator - Analysis Report", 'HEADER'))
+        print(self.color(f"Java Legacy Analyzer - Analysis Report", 'HEADER'))
         print(self.color("=" * 80, 'BOLD'))
         print()
         

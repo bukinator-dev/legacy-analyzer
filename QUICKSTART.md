@@ -1,4 +1,4 @@
-# Java Mock Generator - Quick Start Guide
+# Java Legacy Analyzer - Quick Start Guide
 
 ## 🚀 Get Started in 2 Minutes
 

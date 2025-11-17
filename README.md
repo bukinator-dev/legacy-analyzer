@@ -1,4 +1,4 @@
-# Java Mock Generator & API Analyzer
+# Java Legacy Analyzer
 
 A powerful CLI tool that analyzes Java legacy code, generates Mockito test mocks, and maps API invocation sequences across your entire codebase.
 
@@ -37,7 +37,7 @@ A powerful CLI tool that analyzes Java legacy code, generates Mockito test mocks
 **Setup:**
 ```bash
 # Clone or download the repository
-cd java-mock-generator
+cd legacy-analyzer
 
 # Make the CLI executable (Unix/Linux/macOS)
 chmod +x legacy-cli
@@ -55,7 +55,7 @@ python main.py --help
 **Adding to PATH (Optional):**
 ```bash
 # Unix/Linux/macOS - Add to ~/.bashrc or ~/.zshrc
-export PATH="$PATH:/path/to/java-mock-generator"
+export PATH="$PATH:/path/to/legacy-analyzer"
 
 # Windows - Add the directory to your System PATH environment variable
 # Then you can use: legacy-cli analyze MyFile.java
@@ -356,7 +356,7 @@ Exception Paths:
 ## 📁 Output Directory Structure
 
 ```
-java-mock-generator/
+legacy-analyzer/
 ├── legacy-cli                 # Unix/Linux/macOS executable
 ├── legacy-cli.bat             # Windows batch file
 ├── main.py                    # CLI entry point
@@ -588,7 +588,7 @@ public void testGetUserById_Success() {
 
 ### Project Structure
 ```
-java-mock-generator/
+legacy-analyzer/
 ├── 📄 README.md              ← You are here
 ├── 📄 CHANGELOG.md           ← Version history
 ├── 📄 QUICKSTART.md          ← 2-minute guide
